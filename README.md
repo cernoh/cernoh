@@ -1,4 +1,10 @@
-### Hi!! I'm a cyber security student hoping to get a job in the field and hopefully do some good ٩(^ᗜ^ )و ´-
+### Hi!! ٩(^ᗜ^ )و ´-
+
+CertHE in Computer Science with Cyber Security (Merit) from the University of London, hoping to get my first job in the field and do some good.
+
+I build tools in Rust, Go & Python, run NixOS, fuzz things, and create a whole lotta repos — start with haragriva, my dotfiles and fish-bite.
+
+📫 davr.is-a.dev · linkedin.com/in/davincey-ragaven-76a220252
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/V7V81BL3DZ)
 
